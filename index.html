@@ -136,7 +136,7 @@
 </head>
 <body>
     <h1>Валидатор почтовых ящиков</h1>
-    <p>Дата генерации файла 2026-11-29 20:11:50Z (pi4)</p>
+    <p>Дата генерации файла 2026-11-30 07:11:53Z (pi4)</p>
     <p>
         <a href="https://belpost.by/Pochtovyyeyashchiki?display_type=map">Карта на сайте Белпочты</a>,    <a href="https://t.me/byosm">Телеграм чат OpenStreetMap Беларусь</a>
     </p>
@@ -247,7 +247,7 @@
         <div class="column">
             <h4>Условные обозначения</h4>
 
-            <font color="red"> &hearts;</font> <input type="checkbox" id="notFound" name="notFound" value="yes" onclick="clickNotFound()" /> Не найден (2267 шт.)<br />
+            <font color="red"> &hearts;</font> <input type="checkbox" id="notFound" name="notFound" value="yes" onclick="clickNotFound()" /> Не найден (2265 шт.)<br />
             <font color="Orange"> &hearts;</font> <input type="checkbox" id="noPhoto" name="noPhoto" value="yes" onclick="clickNoPhoto()" /> Найден, нужно сделать фото и (или) внести время сбора почты (315 шт.)<br />
             <font color="2981ca"> &hearts;</font> <input type="checkbox" id="fix" name="fix" value="yes" onclick="clickFix()" /> Найден, нужно добавить(изменить) теги (67 шт.)<br />
             <font color="Black"> &hearts;</font> <input type="checkbox" id="notExist" name="notExist" value="yes" onclick="clickNotExist()" /> Не найден на местности. (6 шт.)<br />
@@ -257,7 +257,7 @@
             </span>
             <br />
             <font color="Green"> &hearts;</font> <input type="checkbox" id="found" name="found" checked=true onclick="clickFound()" /> Все в порядке (789 шт.)<br />
-            Всего точек 4127 шт.</p>
+            Всего точек 4125 шт.</p>
         </div>
         <div class="column" width=>
             <fieldset>
@@ -12631,29 +12631,13 @@ marker.bindPopup(`<b>Номер ящика 2-30</b><a href="?markerId=927" title
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([55.17692,30.17304],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(928, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 2-31</b><a href="?markerId=928" title="Ссылка">🔗</a><br /><b>ППС ОПС №2 г.Витебск</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/55.17692/30.17304>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/55.17692/30.17304>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=30.17284&top=55.17712&right=30.17324&bottom=55.17672>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=55.17692&lng=30.17304&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#928">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/928>г. Витебск, ул. 5 Кооперативная 6</a>(ref:belpost=928)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([55.1836827,30.1915804],{icon:iconNormal}).addTo(mymap);
+var marker = L.marker([55.1837195,30.1916729],{icon:iconNormal}).addTo(mymap);
 markersStorage.set(929, marker);
 foundMarkers.push(marker);
 marker.bindPopup(`<b>Номер ящика 2-32</b><a href="?markerId=929" title="Ссылка">🔗</a><br /><b>ППС №1 ОПС №15 г.Витебск</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/node/11696507814>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit?node=11696507814#map=19/55.1836827/30.1915804>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=30.1913804&top=55.1838827&right=30.1917804&bottom=55.1834827&select=node11696507814&addtags=ref=2-32%7Cref:belpost=929%7Coperator:wikidata=Q2662336%7Coperator=Белпошта%7Coperator:be=Белпошта%7Coperator:ru=Белпочта%7Coperator:en=Belposhta>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=55.1836827&lng=30.1915804&z=18>Mapillary</a>
+<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/node/11696507814>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit?node=11696507814#map=19/55.1837195/30.1916729>iD</a>
+ | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=30.1914729&top=55.1839195&right=30.1918729&bottom=55.1835195&select=node11696507814&addtags=ref=2-32%7Cref:belpost=929%7Coperator:wikidata=Q2662336%7Coperator=Белпошта%7Coperator:be=Белпошта%7Coperator:ru=Белпочта%7Coperator:en=Belposhta>JOSM</a>
+ | <a target="_blank" href=https://www.mapillary.com/app/?lat=55.1837195&lng=30.1916729&z=18>Mapillary</a>
   | <a target="_blank" href="https://pewu.github.io/osm-history/#/node/11696507814">History</a>
  | <a target="_blank" href="history.html?#929">Changes</a>
 <br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/929>г. Витебск, ул. Димитрова 40А</a>(ref:belpost=929)
@@ -18467,22 +18451,6 @@ marker.bindPopup(`<b>Номер ящика 10</b><a href="?markerId=1494" title=
     <tr>
         <td><strong>Теги на карте:</strong><br/>amenity=post_box<br/>check_date:collection_times=2025-10-20<br/>collection_times=Tu-Fr 16:00; Sa 15:00<br/>mapillary=822822250164717<br/>operator=Белпошта<br/>operator:be=Белпошта<br/>operator:en=Belposhta<br/>operator:ru=Белпочта<br/>operator:wikidata=Q2662336<br/>post_box:design=forging<br/>post_box:type=lamp<br/>ref=1<br/>ref:belpost=1494<br/>support=pole<br/>tourism=artwork<br/></td>
         <td style="float:right"><strong>Рекомендуемы теги:</strong><br/>ref=10<br/></td>
-    </tr>
-</table> `);
-var marker = L.marker([55.357481,27.443658],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(1495, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 2</b><a href="?markerId=1495" title="Ссылка">🔗</a><br /><b>ОПС Бильдюги</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/55.357481/27.443658>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/55.357481/27.443658>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=27.443458&top=55.357681&right=27.443858&bottom=55.357281>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=55.357481&lng=27.443658&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#1495">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/1495>Витебская обл., Шарковщинский р-н, аг. Бильдюги, ул. Мира 2</a>(ref:belpost=1495)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
     </tr>
 </table> `);
 var marker = L.marker([55.4115692,27.7357688],{icon:iconNormal}).addTo(mymap);
