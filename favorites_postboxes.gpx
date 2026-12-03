@@ -718,9 +718,9 @@
 ОПС №2 г.Жабинка
 Брестская обл., Жабинковский р-н, г. Жабинка, ул. 22 съезда КПСС 10А</desc><type>Заполнен</type></wpt><wpt lat="52.2867009" lon="24.0699436"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 12</name><desc>ref:belpost=519
 ОПС Кривляны
-Брестская обл., Жабинковский р-н, аг. Кривляны, ул. Центральная 33</desc><type>Заполнен</type></wpt><wpt lat="52.3177110" lon="23.9959819"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 14</name><desc>ref:belpost=520
+Брестская обл., Жабинковский р-н, аг. Кривляны, ул. Центральная 33</desc><type>Заполнен</type></wpt><wpt lat="52.3177110" lon="23.9959819"><extensions><color>#808080</color><icon>letter_box</icon></extensions><name>Номер 14</name><desc>ref:belpost=520
 ОПС Орепичи
-Брестская обл., Жабинковский р-н, д. Орепичи, ул. Т.К.Лося 8</desc><type>Заполнен</type></wpt><wpt lat="52.2676773" lon="23.9864700"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 16</name><desc>ref:belpost=521
+Брестская обл., Жабинковский р-н, д. Орепичи, ул. Т.К.Лося 8</desc><type>Удалить с карты</type></wpt><wpt lat="52.2676773" lon="23.9864700"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 16</name><desc>ref:belpost=521
 ОПС Степанки
 Брестская обл., Жабинковский р-н, аг. Степанки, ул. Новая 14</desc><type>Заполнен</type></wpt><wpt lat="52.2349098" lon="24.0796395"><extensions><color>#808080</color><icon>letter_box</icon></extensions><name>Номер 20</name><desc>ref:belpost=522
 ППС Матеевичи ОПС №1 г.Жабинка
@@ -746,9 +746,9 @@
 стоянка ПОПС №1 г.Жабинка (н.п. Санаторий Буг)
 Брестская обл., Жабинковский р-н, д. Санаторий "Буг", ул. Центральная 3</desc><type>Заполнен</type></wpt><wpt lat="52.1682322" lon="24.1534511"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 40</name><desc>ref:belpost=540
 стоянка ПОПС №1 г.Жабинка (н.п. Чижевщина)
-Брестская обл., Жабинковский р-н, д. Чижевщина, ул. Центральная 42</desc><type>Заполнен</type></wpt><wpt lat="52.1529982" lon="24.0508925"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 31</name><desc>ref:belpost=541
+Брестская обл., Жабинковский р-н, д. Чижевщина, ул. Центральная 42</desc><type>Заполнен</type></wpt><wpt lat="52.1529982" lon="24.0508925"><extensions><color>#808080</color><icon>letter_box</icon></extensions><name>Номер 31</name><desc>ref:belpost=541
 стоянка ПОПС №1 г.Жабинка (н.п.Федьковичи)
-Брестская обл., Жабинковский р-н, д. Федьковичи, ул. Гагарина 42</desc><type>Заполнен</type></wpt><wpt lat="51.730183" lon="24.11866"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 1</name><desc>ref:belpost=542
+Брестская обл., Жабинковский р-н, д. Федьковичи, ул. Гагарина 42</desc><type>Удалить с карты</type></wpt><wpt lat="51.730183" lon="24.11866"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 1</name><desc>ref:belpost=542
 ОПС Мельники
 Брестская обл., Малоритский р-н, д. Мельники, ул. Южная 1</desc><type>Отсутствует</type></wpt><wpt lat="51.711776" lon="24.097245"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 3</name><desc>ref:belpost=543
 ОПС Хотислав
@@ -5777,19 +5777,11 @@
 ОПС Красная Буда
 Могилевская обл., Кричевский р-н, аг. Красная Буда, ул. Клубная 3</desc><type>Отсутствует</type></wpt><wpt lat="53.774733" lon="31.810045"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 19</name><desc>ref:belpost=5175
 ОПС Дяговичи
-Могилевская обл., Кричевский р-н, д. Дяговичи, ул. Центральная 15</desc><type>Отсутствует</type></wpt><wpt lat="53.833305" lon="31.749957"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 21</name><desc>ref:belpost=5177
-стоянка ПОПС №1 г.Кричев (н.п.Лобковичи)
-Могилевская обл., Кричевский р-н, д. Лобковичи, ул. Шоссейная 2</desc><type>Отсутствует</type></wpt><wpt lat="53.71901" lon="31.643785"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 22</name><desc>ref:belpost=5178
+Могилевская обл., Кричевский р-н, д. Дяговичи, ул. Центральная 15</desc><type>Отсутствует</type></wpt><wpt lat="53.71901" lon="31.643785"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 22</name><desc>ref:belpost=5178
 ОПС Бель 1
-Могилевская обл., Кричевский р-н, аг. Бель 1, ул. Центральная 1</desc><type>Отсутствует</type></wpt><wpt lat="53.816457" lon="31.579932"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 23</name><desc>ref:belpost=5179
-стоянка ПОПС №2 г.Кричев (н.п.Луты)
-Могилевская обл., Кричевский р-н, д. Луты, ул. Первомайская 6</desc><type>Отсутствует</type></wpt><wpt lat="53.857401" lon="31.543748"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 24</name><desc>ref:belpost=5180
+Могилевская обл., Кричевский р-н, аг. Бель 1, ул. Центральная 1</desc><type>Отсутствует</type></wpt><wpt lat="53.857401" lon="31.543748"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 24</name><desc>ref:belpost=5180
 ОПС Молятичи
-Могилевская обл., Кричевский р-н, аг. Молятичи, ул. Центральная 83</desc><type>Отсутствует</type></wpt><wpt lat="53.656313" lon="31.711625"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 25</name><desc>ref:belpost=5181
-стоянка ПОПС №2 г.Кричев (н.п.Сычики)
-Могилевская обл., Кричевский р-н, д. Сычики, ул. Центральная 34</desc><type>Отсутствует</type></wpt><wpt lat="53.80324" lon="31.427228"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 26</name><desc>ref:belpost=5182
-стоянка ПОПС №2 г.Кричев (н.п.Осовец)
-Могилевская обл., Кричевский р-н, д. Осовец, ул. Луговая 4</desc><type>Отсутствует</type></wpt><wpt lat="53.658735" lon="31.716387"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 27</name><desc>ref:belpost=5183
+Могилевская обл., Кричевский р-н, аг. Молятичи, ул. Центральная 83</desc><type>Отсутствует</type></wpt><wpt lat="53.658735" lon="31.716387"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 27</name><desc>ref:belpost=5183
 ОПС Ботвиновка
 Могилевская обл., Кричевский р-н, аг. Ботвиновка, ул. Центральная 11</desc><type>Отсутствует</type></wpt><wpt lat="53.700612" lon="31.586957"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 28</name><desc>ref:belpost=5184
 ОПС Костюшковичи
@@ -6035,17 +6027,13 @@
 ОПС №1 г.Чаусы
 Могилевская обл., Чаусский р-н, г. Чаусы, ул. 60 лет СССР 65А</desc><type>Отсутствует</type></wpt><wpt lat="53.746155" lon="30.893638"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 6</name><desc>ref:belpost=5350
 ОПС Антоновка
-Могилевская обл., Чаусский р-н, аг. Антоновка, пер. Центральный 2</desc><type>Отсутствует</type></wpt><wpt lat="53.836953" lon="30.834318"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 7</name><desc>ref:belpost=5351
-ОПС Благовичи
-Могилевская обл., Чаусский р-н, д. Благовичи, ул. Центральная 19</desc><type>Отсутствует</type></wpt><wpt lat="53.797909" lon="30.743344"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 9</name><desc>ref:belpost=5352
+Могилевская обл., Чаусский р-н, аг. Антоновка, пер. Центральный 2</desc><type>Отсутствует</type></wpt><wpt lat="53.797909" lon="30.743344"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 9</name><desc>ref:belpost=5352
 ОПС Войнилы
 Могилевская обл., Чаусский р-н, аг. Войнилы, ул. Центральная 31</desc><type>Отсутствует</type></wpt><wpt lat="53.678213" lon="30.675754"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 8</name><desc>ref:belpost=5353
 ОПС Волковичи
 Могилевская обл., Чаусский р-н, аг. Волковичи, ул. Центральная 1</desc><type>Отсутствует</type></wpt><wpt lat="53.816395" lon="30.695155"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 16</name><desc>ref:belpost=5354
 ОПС Горбовичи
-Могилевская обл., Чаусский р-н, аг. Горбовичи, ул. Центральная 17</desc><type>Отсутствует</type></wpt><wpt lat="53.655588" lon="30.934641"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 11</name><desc>ref:belpost=5355
-ППС Дужевка ОПС №2 г.Чаусы
-Могилевская обл., Чаусский р-н, аг. Дужевка, ул. Центральная 32</desc><type>Отсутствует</type></wpt><wpt lat="53.878131" lon="30.909887"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 13</name><desc>ref:belpost=5356
+Могилевская обл., Чаусский р-н, аг. Горбовичи, ул. Центральная 17</desc><type>Отсутствует</type></wpt><wpt lat="53.878131" lon="30.909887"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 13</name><desc>ref:belpost=5356
 ОПС Каменка
 Могилевская обл., Чаусский р-н, аг. Каменка, ул. Центральная 12</desc><type>Отсутствует</type></wpt><wpt lat="53.83894" lon="31.072294"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 14</name><desc>ref:belpost=5358
 ОПС Путьки
@@ -7647,9 +7635,7 @@
 остановка общественного транспорта "Минскрыбпром"
 г. Минск, ул. Стебенёва 6</desc><type>Заполнен</type></wpt><wpt lat="52.3388069" lon="25.9886862"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 26</name><desc>ref:belpost=9363
 ОПС Логишин
-Брестская обл., Пинский р-н, г.п. Логишин, ул. Ленина 102</desc><type>Заполнен</type></wpt><wpt lat="53.77328" lon="31.84121"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 20</name><desc>ref:belpost=9365
-стоянка ПОПС №1 г.Кричев (н.п.Станция Кричев-2)
-Могилевская обл., Кричевский р-н, н.п. Станция Кричев-2, ул. Первомайская 42А</desc><type>Отсутствует</type></wpt><wpt lat="53.293741" lon="29.401545"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 3</name><desc>ref:belpost=9371
+Брестская обл., Пинский р-н, г.п. Логишин, ул. Ленина 102</desc><type>Заполнен</type></wpt><wpt lat="53.293741" lon="29.401545"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 3</name><desc>ref:belpost=9371
 ППС Пацева Слобода ОПС №1 г.Кировск
 Могилевская обл., Кировский р-н, д. Пацева Слобода, ул. Заречная 71А</desc><type>Отсутствует</type></wpt><wpt lat="53.25733" lon="29.479601"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 6</name><desc>ref:belpost=9373
 ППС №1 ОПС №1 г.Кировск

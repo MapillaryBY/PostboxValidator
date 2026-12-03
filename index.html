@@ -136,7 +136,7 @@
 </head>
 <body>
     <h1>Валидатор почтовых ящиков</h1>
-    <p>Дата генерации файла 2026-12-02 20:12:01Z (pi4)</p>
+    <p>Дата генерации файла 2026-12-03 07:12:22Z (pi4)</p>
     <p>
         <a href="https://belpost.by/Pochtovyyeyashchiki?display_type=map">Карта на сайте Белпочты</a>,    <a href="https://t.me/byosm">Телеграм чат OpenStreetMap Беларусь</a>
     </p>
@@ -247,17 +247,17 @@
         <div class="column">
             <h4>Условные обозначения</h4>
 
-            <font color="red"> &hearts;</font> <input type="checkbox" id="notFound" name="notFound" value="yes" onclick="clickNotFound()" /> Не найден (2265 шт.)<br />
+            <font color="red"> &hearts;</font> <input type="checkbox" id="notFound" name="notFound" value="yes" onclick="clickNotFound()" /> Не найден (2258 шт.)<br />
             <font color="Orange"> &hearts;</font> <input type="checkbox" id="noPhoto" name="noPhoto" value="yes" onclick="clickNoPhoto()" /> Найден, нужно сделать фото и (или) внести время сбора почты (315 шт.)<br />
             <font color="2981ca"> &hearts;</font> <input type="checkbox" id="fix" name="fix" value="yes" onclick="clickFix()" /> Найден, нужно добавить(изменить) теги (67 шт.)<br />
             <font color="Black"> &hearts;</font> <input type="checkbox" id="notExist" name="notExist" value="yes" onclick="clickNotExist()" /> Не найден на местности. (6 шт.)<br />
-            <font color="Gray"> &hearts;</font> <input type="checkbox" id="toDelete" name="toDelete" value="yes" onclick="clickToDelete()" /> Нет у Белпочты, но есть на карте. (683 шт.)<span class="info-tooltip">
+            <font color="Gray"> &hearts;</font> <input type="checkbox" id="toDelete" name="toDelete" value="yes" onclick="clickToDelete()" /> Нет у Белпочты, но есть на карте. (685 шт.)<span class="info-tooltip">
                 <span class="info-icon">i</span>
                 <span class="tooltip-text">Ящики, которые ранее были найдены и привязаны с помощью ref:belpost</span>
             </span>
             <br />
-            <font color="Green"> &hearts;</font> <input type="checkbox" id="found" name="found" checked=true onclick="clickFound()" /> Все в порядке (789 шт.)<br />
-            Всего точек 4125 шт.</p>
+            <font color="Green"> &hearts;</font> <input type="checkbox" id="found" name="found" checked=true onclick="clickFound()" /> Все в порядке (787 шт.)<br />
+            Всего точек 4118 шт.</p>
         </div>
         <div class="column" width=>
             <fieldset>
@@ -7138,16 +7138,16 @@ marker.bindPopup(`<b>Номер ящика 12</b><a href="?markerId=519" title="
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([52.3177110,23.9959819],{icon:iconNormal}).addTo(mymap);
+var marker = L.marker([52.3177110,23.9959819],{icon:iconToDelete}).addTo(mymap);
 markersStorage.set(520, marker);
-foundMarkers.push(marker);
+toDeleteMarkers.push(marker);
 marker.bindPopup(`<b>Номер ящика 14</b><a href="?markerId=520" title="Ссылка">🔗</a><br /><b>ОПС Орепичи</b>
 <br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/node/13046578998>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit?node=13046578998#map=19/52.3177110/23.9959819>iD</a>
  | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=23.9957819&top=52.3179110&right=23.9961819&bottom=52.3175110&select=node13046578998&addtags=ref=14%7Cref:belpost=520%7Coperator:wikidata=Q2662336%7Coperator=Белпошта%7Coperator:be=Белпошта%7Coperator:ru=Белпочта%7Coperator:en=Belposhta>JOSM</a>
  | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.3177110&lng=23.9959819&z=18>Mapillary</a>
   | <a target="_blank" href="https://pewu.github.io/osm-history/#/node/13046578998">History</a>
  | <a target="_blank" href="history.html?#520">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/520>Брестская обл., Жабинковский р-н, д. Орепичи, ул. Т.К.Лося 8</a>(ref:belpost=520)
+<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/520><s>Брестская обл., Жабинковский р-н, д. Орепичи, ул. Т.К.Лося 8</s></a>(ref:belpost=520)
 <br /><a href="https://www.mapillary.com/app/?pKey=645439071903004&focus=photo" target="_blank">Mapillary</a>
 <br />
 <a href="https://scontent-waw2-2.xx.fbcdn.net/m1/v/t6/AQOu5gAabUWuHl6IP5M0KolYT7qqqJ64-QFs4tkyB5L1G1n5BJwpJDE7W-zJmOq0QZXZham3k2Tlpf3AXHDms1OgSh21gIfdnuYmnqhlEeB93wve1c9FQLXE5gMlSqsK2f5jz3p3b0wizMNZxTvNWNhBppfj0xc_mD5agH0qK99-c-M?edm=ALXxkZ8EAAAA&_nc_gid=5ay434W814meEr-V_V0epQ&_nc_oc=AdroEYYXmYcPNdcXkGS-HaTYTrtIqnOYBthyfzAW9xgNq_pM2gIrwr5HDqW7AYLWuXI&ccb=10-5&oh=00_AQQ8bJqwYEv9vQTfii22N4Cgt2NUVVrr8xIOjpDMrm04uQ&oe=6B18D354&_nc_sid=201bca" target="_blank"><img src="https://scontent-waw2-2.xx.fbcdn.net/m1/v/t6/AQOu5gAabUWuHl6IP5M0KolYT7qqqJ64-QFs4tkyB5L1G1n5BJwpJDE7W-zJmOq0QZXZham3k2Tlpf3AXHDms1OgSh21gIfdnuYmnqhlEeB93wve1c9FQLXE5gMlSqsK2f5jz3p3b0wizMNZxTvNWNhBppfj0xc_mD5agH0qK99-c-M?stp=s256x144&edm=ALXxkZ8EAAAA&_nc_gid=aOVdjbx_1_ZHFSCdTqLs5w&_nc_oc=AdroEYYXmYcPNdcXkGS-HaTYTrtIqnOYBthyfzAW9xgNq_pM2gIrwr5HDqW7AYLWuXI&ccb=10-5&oh=00_AQSXB9rroEQ2jjuzI-RAA919hz2ALIpSUI3PHWZob3FZuw&oe=6B18D354&_nc_sid=201bca" width=256 /></a>
@@ -7422,16 +7422,16 @@ marker.bindPopup(`<b>Номер ящика 40</b><a href="?markerId=540" title="
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([52.1529982,24.0508925],{icon:iconNormal}).addTo(mymap);
+var marker = L.marker([52.1529982,24.0508925],{icon:iconToDelete}).addTo(mymap);
 markersStorage.set(541, marker);
-foundMarkers.push(marker);
+toDeleteMarkers.push(marker);
 marker.bindPopup(`<b>Номер ящика 31</b><a href="?markerId=541" title="Ссылка">🔗</a><br /><b>стоянка ПОПС №1 г.Жабинка (н.п.Федьковичи)</b>
 <br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/node/10967867727>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit?node=10967867727#map=19/52.1529982/24.0508925>iD</a>
  | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=24.0506925&top=52.1531982&right=24.0510925&bottom=52.1527982&select=node10967867727&addtags=ref=31%7Cref:belpost=541%7Coperator:wikidata=Q2662336%7Coperator=Белпошта%7Coperator:be=Белпошта%7Coperator:ru=Белпочта%7Coperator:en=Belposhta>JOSM</a>
  | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.1529982&lng=24.0508925&z=18>Mapillary</a>
   | <a target="_blank" href="https://pewu.github.io/osm-history/#/node/10967867727">History</a>
  | <a target="_blank" href="history.html?#541">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/541>Брестская обл., Жабинковский р-н, д. Федьковичи, ул. Гагарина 42</a>(ref:belpost=541)
+<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/541><s>Брестская обл., Жабинковский р-н, д. Федьковичи, ул. Гагарина 42</s></a>(ref:belpost=541)
 <br /><a href="https://www.mapillary.com/app/?pKey=761606852325597&focus=photo" target="_blank">Mapillary</a>
 <br />
 <a href="https://scontent-waw2-2.xx.fbcdn.net/m1/v/t6/AQOeGEocMXFv6d8lnweDY04RRqCtbNSOQ22-duNxvCwj883kuIaRS3xzBllPDHHsgvHe77UIEIZzb0gnivHL0BMsJobGe3biPp9Ia8vkCkJ2qucDeleme-4YWY3h5CwfYXMj_S23ZgtUKF7z1J5e_KA5tOifMIrX478hRbIzHySu41Q?edm=ALXxkZ8EAAAA&_nc_gid=YaAdOHzYSVzOIm_tsiajow&_nc_oc=AdpH3Va_rzW07DqsNdgilHFp4khyNhHvgTdJp7bCuFUzrzzjAg3LCN5kIG7gyEDG_uk&ccb=10-5&oh=00_AQTjWV0AQ3NMoWIj-kjpl-Jevo_C758UZie9VkKi1JOyig&oe=6B18CE25&_nc_sid=201bca" target="_blank"><img src="https://scontent-waw2-2.xx.fbcdn.net/m1/v/t6/AQOeGEocMXFv6d8lnweDY04RRqCtbNSOQ22-duNxvCwj883kuIaRS3xzBllPDHHsgvHe77UIEIZzb0gnivHL0BMsJobGe3biPp9Ia8vkCkJ2qucDeleme-4YWY3h5CwfYXMj_S23ZgtUKF7z1J5e_KA5tOifMIrX478hRbIzHySu41Q?stp=s256x192&edm=ALXxkZ8EAAAA&_nc_gid=jaLxuOIhDXRxs2hty9ZHlg&_nc_oc=AdpH3Va_rzW07DqsNdgilHFp4khyNhHvgTdJp7bCuFUzrzzjAg3LCN5kIG7gyEDG_uk&ccb=10-5&oh=00_AQRUPtrqS7GFy1YBhGWZ2xKyo8wJMAbyuc-GceByhEBjTQ&oe=6B18CE25&_nc_sid=201bca" width=256 /></a>
@@ -50799,22 +50799,6 @@ marker.bindPopup(`<b>Номер ящика 19</b><a href="?markerId=5175" title=
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([53.833305,31.749957],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(5177, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 21</b><a href="?markerId=5177" title="Ссылка">🔗</a><br /><b>стоянка ПОПС №1 г.Кричев (н.п.Лобковичи)</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.833305/31.749957>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.833305/31.749957>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=31.749757&top=53.833505&right=31.750157&bottom=53.833105>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.833305&lng=31.749957&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#5177">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5177>Могилевская обл., Кричевский р-н, д. Лобковичи, ул. Шоссейная 2</a>(ref:belpost=5177)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
 var marker = L.marker([53.71901,31.643785],{icon:iconNotFound}).addTo(mymap);
 markersStorage.set(5178, marker);
 notFoundMarkers.push(marker);
@@ -50831,22 +50815,6 @@ marker.bindPopup(`<b>Номер ящика 22</b><a href="?markerId=5178" title=
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([53.816457,31.579932],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(5179, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 23</b><a href="?markerId=5179" title="Ссылка">🔗</a><br /><b>стоянка ПОПС №2 г.Кричев (н.п.Луты)</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.816457/31.579932>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.816457/31.579932>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=31.579732&top=53.816657&right=31.580132&bottom=53.816257>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.816457&lng=31.579932&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#5179">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5179>Могилевская обл., Кричевский р-н, д. Луты, ул. Первомайская 6</a>(ref:belpost=5179)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
 var marker = L.marker([53.857401,31.543748],{icon:iconNotFound}).addTo(mymap);
 markersStorage.set(5180, marker);
 notFoundMarkers.push(marker);
@@ -50857,38 +50825,6 @@ marker.bindPopup(`<b>Номер ящика 24</b><a href="?markerId=5180" title=
  
  | <a target="_blank" href="history.html?#5180">Changes</a>
 <br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5180>Могилевская обл., Кричевский р-н, аг. Молятичи, ул. Центральная 83</a>(ref:belpost=5180)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([53.656313,31.711625],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(5181, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 25</b><a href="?markerId=5181" title="Ссылка">🔗</a><br /><b>стоянка ПОПС №2 г.Кричев (н.п.Сычики)</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.656313/31.711625>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.656313/31.711625>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=31.711425&top=53.656513&right=31.711825&bottom=53.656113>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.656313&lng=31.711625&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#5181">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5181>Могилевская обл., Кричевский р-н, д. Сычики, ул. Центральная 34</a>(ref:belpost=5181)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([53.80324,31.427228],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(5182, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 26</b><a href="?markerId=5182" title="Ссылка">🔗</a><br /><b>стоянка ПОПС №2 г.Кричев (н.п.Осовец)</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.80324/31.427228>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.80324/31.427228>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=31.427028&top=53.80344&right=31.427428&bottom=53.80304>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.80324&lng=31.427228&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#5182">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5182>Могилевская обл., Кричевский р-н, д. Осовец, ул. Луговая 4</a>(ref:belpost=5182)
 <br /><table>
     <tr>
         <td></td>
@@ -52883,22 +52819,6 @@ marker.bindPopup(`<b>Номер ящика 6</b><a href="?markerId=5350" title="
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([53.836953,30.834318],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(5351, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 7</b><a href="?markerId=5351" title="Ссылка">🔗</a><br /><b>ОПС Благовичи</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.836953/30.834318>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.836953/30.834318>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=30.834118&top=53.837153&right=30.834518&bottom=53.836753>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.836953&lng=30.834318&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#5351">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5351>Могилевская обл., Чаусский р-н, д. Благовичи, ул. Центральная 19</a>(ref:belpost=5351)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
 var marker = L.marker([53.797909,30.743344],{icon:iconNotFound}).addTo(mymap);
 markersStorage.set(5352, marker);
 notFoundMarkers.push(marker);
@@ -52941,22 +52861,6 @@ marker.bindPopup(`<b>Номер ящика 16</b><a href="?markerId=5354" title=
  
  | <a target="_blank" href="history.html?#5354">Changes</a>
 <br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5354>Могилевская обл., Чаусский р-н, аг. Горбовичи, ул. Центральная 17</a>(ref:belpost=5354)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([53.655588,30.934641],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(5355, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 11</b><a href="?markerId=5355" title="Ссылка">🔗</a><br /><b>ППС Дужевка ОПС №2 г.Чаусы</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.655588/30.934641>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.655588/30.934641>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=30.934441&top=53.655788&right=30.934841&bottom=53.655388>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.655588&lng=30.934641&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#5355">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5355>Могилевская обл., Чаусский р-н, аг. Дужевка, ул. Центральная 32</a>(ref:belpost=5355)
 <br /><table>
     <tr>
         <td></td>
@@ -67891,22 +67795,6 @@ marker.bindPopup(`<b>Номер ящика 26</b><a href="?markerId=9363" title=
 <table>
     <tr>
         <td><strong>Теги на карте:</strong><br/>amenity=post_box<br/>check_date:collection_times=2024-11-07<br/>collection_times=Tu-Sa 14:40<br/>drive_through=yes<br/>mapillary=1312657526768736<br/>opening_hours=24/7<br/>operator=Белпошта<br/>operator:be=Белпошта<br/>operator:en=Belposhta<br/>operator:ru=Белпочта<br/>operator:wikidata=Q2662336<br/>post_box:design=small_soviet<br/>post_box:type=lamp<br/>ref=26<br/>ref:belpost=9363<br/>support=pole<br/></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([53.77328,31.84121],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(9365, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 20</b><a href="?markerId=9365" title="Ссылка">🔗</a><br /><b>стоянка ПОПС №1 г.Кричев (н.п.Станция Кричев-2)</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/53.77328/31.84121>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/53.77328/31.84121>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=31.84101&top=53.77348&right=31.84141&bottom=53.77308>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.77328&lng=31.84121&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#9365">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/9365>Могилевская обл., Кричевский р-н, н.п. Станция Кричев-2, ул. Первомайская 42А</a>(ref:belpost=9365)
-<br /><table>
-    <tr>
-        <td></td>
         <td style="float:right"></td>
     </tr>
 </table> `);
