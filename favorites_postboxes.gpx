@@ -112,9 +112,7 @@
 ОПС Тешевле
 Брестская обл., Барановичский р-н, д. Тешевле, ул. Октябрьская 135</desc><type>Отсутствует</type></wpt><wpt lat="52.9693535" lon="25.9333870"><extensions><color>#F7C51E</color><icon>letter_box</icon></extensions><name>Номер 24</name><desc>ref:belpost=79
 ОПС Утес
-Брестская обл., Барановичский р-н, д. Утес, ул. Гагарина 53</desc><type>Нет фото или времени</type></wpt><wpt lat="52.910843" lon="26.113441"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 1</name><desc>ref:belpost=80
-ОПС Головнинцы
-Брестская обл., Ляховичский р-н, д. Головнинцы, ул. Интернациональная 34</desc><type>Отсутствует</type></wpt><wpt lat="53.1088777" lon="26.1687836"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 2</name><desc>ref:belpost=81
+Брестская обл., Барановичский р-н, д. Утес, ул. Гагарина 53</desc><type>Нет фото или времени</type></wpt><wpt lat="53.1088777" lon="26.1687836"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 2</name><desc>ref:belpost=81
 ОПС Дарево
 Брестская обл., Ляховичский р-н, аг. Дарево, ул. Майская 12</desc><type>Заполнен</type></wpt><wpt lat="53.075169" lon="26.44589"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 3</name><desc>ref:belpost=82
 ОПС Жеребковичи
@@ -126,9 +124,9 @@
 ОПС Кривошин
 Брестская обл., Ляховичский р-н, д. Кривошин, ул. Здановича 6</desc><type>Отсутствует</type></wpt><wpt lat="52.832282" lon="26.095562"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 9</name><desc>ref:belpost=88
 ОПС Липск
-Брестская обл., Ляховичский р-н, аг. Липск, ул. Советская 33</desc><type>Отсутствует</type></wpt><wpt lat="52.9544353" lon="26.0698018"><extensions><color>#F7C51E</color><icon>letter_box</icon></extensions><name>Номер 10</name><desc>ref:belpost=89
+Брестская обл., Ляховичский р-н, аг. Липск, ул. Советская 33</desc><type>Отсутствует</type></wpt><wpt lat="52.9544353" lon="26.0698018"><extensions><color>#808080</color><icon>letter_box</icon></extensions><name>Номер 10</name><desc>ref:belpost=89
 ОПС Малое Городище
-Брестская обл., Ляховичский р-н, аг. Малое Городище, ул. Новая 16</desc><type>Нет фото или времени</type></wpt><wpt lat="52.953545" lon="26.314314"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 11</name><desc>ref:belpost=90
+Брестская обл., Ляховичский р-н, аг. Малое Городище, ул. Новая 16</desc><type>Удалить с карты</type></wpt><wpt lat="52.953545" lon="26.314314"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 11</name><desc>ref:belpost=90
 ОПС Гончары
 Брестская обл., Ляховичский р-н, д. Гончары, ул. Школьная 7</desc><type>Отсутствует</type></wpt><wpt lat="52.775615" lon="26.135306"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 12</name><desc>ref:belpost=91
 ОПС Новоселки
@@ -346,9 +344,7 @@
 ОПС Осовцы
 Брестская обл., Дрогичинский р-н, аг. Осовцы, ул. Советская 65</desc><type>Отсутствует</type></wpt><wpt lat="51.966561" lon="24.939343"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 27</name><desc>ref:belpost=261
 ОПС Радостово
-Брестская обл., Дрогичинский р-н, аг. Радостово, ул. Почтовая 1</desc><type>Отсутствует</type></wpt><wpt lat="52.229625" lon="25.21359"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 28</name><desc>ref:belpost=262
-ОПС Ровины
-Брестская обл., Дрогичинский р-н, д. Ровины, ул. Садовая 11</desc><type>Отсутствует</type></wpt><wpt lat="51.967621" lon="25.025528"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 29</name><desc>ref:belpost=263
+Брестская обл., Дрогичинский р-н, аг. Радостово, ул. Почтовая 1</desc><type>Отсутствует</type></wpt><wpt lat="51.967621" lon="25.025528"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 29</name><desc>ref:belpost=263
 ОПС Сварынь
 Брестская обл., Дрогичинский р-н, д. Сварынь, ул. Ленина 175</desc><type>Отсутствует</type></wpt><wpt lat="52.33359" lon="25.232149"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 30</name><desc>ref:belpost=264
 ОПС Хомск
@@ -488,9 +484,7 @@
 ОПС Бельск
 Брестская обл., Кобринский р-н, д. Бельск, ул. Советская 38</desc><type>Отсутствует</type></wpt><wpt lat="52.2801591" lon="24.4263095"><extensions><color>#F7C51E</color><icon>letter_box</icon></extensions><name>Номер 4</name><desc>ref:belpost=339
 ОПС Буховичи
-Брестская обл., Кобринский р-н, аг. Буховичи, ул. Центральная 2</desc><type>Нет фото или времени</type></wpt><wpt lat="52.083821" lon="24.303022"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 5</name><desc>ref:belpost=340
-ОПС Верхолесье
-Брестская обл., Кобринский р-н, д. Верхолесье, ул. Чкалова 48</desc><type>Отсутствует</type></wpt><wpt lat="52.202987" lon="24.663007"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 7</name><desc>ref:belpost=342
+Брестская обл., Кобринский р-н, аг. Буховичи, ул. Центральная 2</desc><type>Нет фото или времени</type></wpt><wpt lat="52.202987" lon="24.663007"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 7</name><desc>ref:belpost=342
 ОПС Городец
 Брестская обл., Кобринский р-н, аг. Городец, ул. Пушкина 10</desc><type>Отсутствует</type></wpt><wpt lat="52.240942" lon="24.728104"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 8</name><desc>ref:belpost=343
 ОПС Грушево
@@ -532,9 +526,7 @@
 ОПС Тевли
 Брестская обл., Кобринский р-н, д. Тевли, ул. Первомайская 11</desc><type>Заполнен</type></wpt><wpt lat="52.2467294" lon="24.5048508"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 35</name><desc>ref:belpost=369
 ОПС Закросница
-Брестская обл., Кобринский р-н, д. Закросница, ул. Школьная 11</desc><type>Заполнен</type></wpt><wpt lat="52.058644" lon="24.481472"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 36</name><desc>ref:belpost=370
-ОПС Хабовичи
-Брестская обл., Кобринский р-н, д. Хабовичи, ул. Кутузова 38</desc><type>Отсутствует</type></wpt><wpt lat="52.147588" lon="24.370679"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 37</name><desc>ref:belpost=371
+Брестская обл., Кобринский р-н, д. Закросница, ул. Школьная 11</desc><type>Заполнен</type></wpt><wpt lat="52.147588" lon="24.370679"><extensions><color>#fc0707</color><icon>letter_box</icon></extensions><name>Номер 37</name><desc>ref:belpost=371
 ОПС Хидры
 Брестская обл., Кобринский р-н, аг. Хидры, ул. Ленина 11</desc><type>Отсутствует</type></wpt><wpt lat="52.3260304" lon="24.6557762"><extensions><color>#15A11E</color><icon>letter_box</icon></extensions><name>Номер 38</name><desc>ref:belpost=372
 ОПС Шеметовка

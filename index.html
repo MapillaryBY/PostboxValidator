@@ -136,7 +136,7 @@
 </head>
 <body>
     <h1>Валидатор почтовых ящиков</h1>
-    <p>Дата генерации файла 2026-12-14 13:12:59Z (pi4)</p>
+    <p>Дата генерации файла 2026-12-14 20:12:14Z (pi4)</p>
     <p>
         <a href="https://belpost.by/Pochtovyyeyashchiki?display_type=map">Карта на сайте Белпочты</a>,    <a href="https://t.me/byosm">Телеграм чат OpenStreetMap Беларусь</a>
     </p>
@@ -247,17 +247,17 @@
         <div class="column">
             <h4>Условные обозначения</h4>
 
-            <font color="red"> &hearts;</font> <input type="checkbox" id="notFound" name="notFound" value="yes" onclick="clickNotFound()" /> Не найден (2258 шт.)<br />
-            <font color="Orange"> &hearts;</font> <input type="checkbox" id="noPhoto" name="noPhoto" value="yes" onclick="clickNoPhoto()" /> Найден, нужно сделать фото и (или) внести время сбора почты (315 шт.)<br />
+            <font color="red"> &hearts;</font> <input type="checkbox" id="notFound" name="notFound" value="yes" onclick="clickNotFound()" /> Не найден (2254 шт.)<br />
+            <font color="Orange"> &hearts;</font> <input type="checkbox" id="noPhoto" name="noPhoto" value="yes" onclick="clickNoPhoto()" /> Найден, нужно сделать фото и (или) внести время сбора почты (314 шт.)<br />
             <font color="2981ca"> &hearts;</font> <input type="checkbox" id="fix" name="fix" value="yes" onclick="clickFix()" /> Найден, нужно добавить(изменить) теги (67 шт.)<br />
             <font color="Black"> &hearts;</font> <input type="checkbox" id="notExist" name="notExist" value="yes" onclick="clickNotExist()" /> Не найден на местности. (6 шт.)<br />
-            <font color="Gray"> &hearts;</font> <input type="checkbox" id="toDelete" name="toDelete" value="yes" onclick="clickToDelete()" /> Нет у Белпочты, но есть на карте. (684 шт.)<span class="info-tooltip">
+            <font color="Gray"> &hearts;</font> <input type="checkbox" id="toDelete" name="toDelete" value="yes" onclick="clickToDelete()" /> Нет у Белпочты, но есть на карте. (685 шт.)<span class="info-tooltip">
                 <span class="info-icon">i</span>
                 <span class="tooltip-text">Ящики, которые ранее были найдены и привязаны с помощью ref:belpost</span>
             </span>
             <br />
             <font color="Green"> &hearts;</font> <input type="checkbox" id="found" name="found" checked=true onclick="clickFound()" /> Все в порядке (787 шт.)<br />
-            Всего точек 4117 шт.</p>
+            Всего точек 4113 шт.</p>
         </div>
         <div class="column" width=>
             <fieldset>
@@ -1455,22 +1455,6 @@ marker.bindPopup(`<b>Номер ящика 24</b><a href="?markerId=79" title="�
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([52.910843,26.113441],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(80, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 1</b><a href="?markerId=80" title="Ссылка">🔗</a><br /><b>ОПС Головнинцы</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/52.910843/26.113441>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/52.910843/26.113441>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=26.113241&top=52.911043&right=26.113641&bottom=52.910643>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.910843&lng=26.113441&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#80">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/80>Брестская обл., Ляховичский р-н, д. Головнинцы, ул. Интернациональная 34</a>(ref:belpost=80)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
 var marker = L.marker([53.1088777,26.1687836],{icon:iconNormal}).addTo(mymap);
 markersStorage.set(81, marker);
 foundMarkers.push(marker);
@@ -1572,16 +1556,16 @@ marker.bindPopup(`<b>Номер ящика 9</b><a href="?markerId=88" title="С
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([52.9544353,26.0698018],{icon:iconVisit}).addTo(mymap);
+var marker = L.marker([52.9544353,26.0698018],{icon:iconToDelete}).addTo(mymap);
 markersStorage.set(89, marker);
-noPhotoMarkers.push(marker);
+toDeleteMarkers.push(marker);
 marker.bindPopup(`<b>Номер ящика 10</b><a href="?markerId=89" title="Ссылка">🔗</a><br /><b>ОПС Малое Городище</b>
 <br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/node/13082143572>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit?node=13082143572#map=19/52.9544353/26.0698018>iD</a>
  | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=26.0696018&top=52.9546353&right=26.0700018&bottom=52.9542353&select=node13082143572&addtags=ref=10%7Cref:belpost=89%7Coperator:wikidata=Q2662336%7Coperator=Белпошта%7Coperator:be=Белпошта%7Coperator:ru=Белпочта%7Coperator:en=Belposhta>JOSM</a>
  | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.9544353&lng=26.0698018&z=18>Mapillary</a>
   | <a target="_blank" href="https://pewu.github.io/osm-history/#/node/13082143572">History</a>
  | <a target="_blank" href="history.html?#89">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/89>Брестская обл., Ляховичский р-н, аг. Малое Городище, ул. Новая 16</a>(ref:belpost=89)
+<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/89><s>Брестская обл., Ляховичский р-н, аг. Малое Городище, ул. Новая 16</s></a>(ref:belpost=89)
 <br /><table>
     <tr>
         <td><strong>Теги на карте:</strong><br/>amenity=post_box<br/>operator=Белпошта<br/>operator:be=Белпошта<br/>operator:en=Belposhta<br/>operator:ru=Белпочта<br/>operator:wikidata=Q2662336<br/>ref=10<br/>ref:belpost=89<br/></td>
@@ -3472,22 +3456,6 @@ marker.bindPopup(`<b>Номер ящика 27</b><a href="?markerId=261" title="
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([52.229625,25.21359],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(262, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 28</b><a href="?markerId=262" title="Ссылка">🔗</a><br /><b>ОПС Ровины</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/52.229625/25.21359>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/52.229625/25.21359>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=25.21339&top=52.229825&right=25.21379&bottom=52.229425>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.229625&lng=25.21359&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#262">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/262>Брестская обл., Дрогичинский р-н, д. Ровины, ул. Садовая 11</a>(ref:belpost=262)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
 var marker = L.marker([51.967621,25.025528],{icon:iconNotFound}).addTo(mymap);
 markersStorage.set(263, marker);
 notFoundMarkers.push(marker);
@@ -4818,22 +4786,6 @@ marker.bindPopup(`<b>Номер ящика 4</b><a href="?markerId=339" title="�
         <td style="float:right"></td>
     </tr>
 </table> `);
-var marker = L.marker([52.083821,24.303022],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(340, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 5</b><a href="?markerId=340" title="Ссылка">🔗</a><br /><b>ОПС Верхолесье</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/52.083821/24.303022>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/52.083821/24.303022>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=24.302822&top=52.084021&right=24.303222&bottom=52.083621>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.083821&lng=24.303022&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#340">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/340>Брестская обл., Кобринский р-н, д. Верхолесье, ул. Чкалова 48</a>(ref:belpost=340)
-<br /><table>
-    <tr>
-        <td></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
 var marker = L.marker([52.202987,24.663007],{icon:iconNotFound}).addTo(mymap);
 markersStorage.set(342, marker);
 notFoundMarkers.push(marker);
@@ -5207,22 +5159,6 @@ marker.bindPopup(`<b>Номер ящика 35</b><a href="?markerId=369" title="
 <table>
     <tr>
         <td><strong>Теги на карте:</strong><br/>amenity=post_box<br/>check_date:collection_times=2023-06-23<br/>collection_times=Tu,Th,Fr 08:35<br/>mapillary=263468072940352<br/>operator=Белпошта<br/>operator:be=Белпошта<br/>operator:en=Belposhta<br/>operator:ru=Белпочта<br/>operator:wikidata=Q2662336<br/>post_box:type=lamp<br/>ref=35<br/>ref:belpost=369<br/>support=wall<br/></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([52.058644,24.481472],{icon:iconNotFound}).addTo(mymap);
-markersStorage.set(370, marker);
-notFoundMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 36</b><a href="?markerId=370" title="Ссылка">🔗</a><br /><b>ОПС Хабовичи</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/#map=16/52.058644/24.481472>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit#map=19/52.058644/24.481472>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=24.481272&top=52.058844&right=24.481672&bottom=52.058444>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=52.058644&lng=24.481472&z=18>Mapillary</a>
- 
- | <a target="_blank" href="history.html?#370">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/370>Брестская обл., Кобринский р-н, д. Хабовичи, ул. Кутузова 38</a>(ref:belpost=370)
-<br /><table>
-    <tr>
-        <td></td>
         <td style="float:right"></td>
     </tr>
 </table> `);
