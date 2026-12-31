@@ -136,7 +136,7 @@
 </head>
 <body>
     <h1>Валидатор почтовых ящиков</h1>
-    <p>Дата генерации файла 2026-12-31 07:11:14Z (pi4)</p>
+    <p>Дата генерации файла 2026-12-31 13:11:12Z (pi4)</p>
     <p>
         <a href="https://belpost.by/Pochtovyyeyashchiki?display_type=map">Карта на сайте Белпочты</a>,    <a href="https://t.me/byosm">Телеграм чат OpenStreetMap Беларусь</a>
     </p>
@@ -251,13 +251,13 @@
             <font color="Orange"> &hearts;</font> <input type="checkbox" id="noPhoto" name="noPhoto" value="yes" onclick="clickNoPhoto()" /> Найден, нужно сделать фото и (или) внести время сбора почты (314 шт.)<br />
             <font color="2981ca"> &hearts;</font> <input type="checkbox" id="fix" name="fix" value="yes" onclick="clickFix()" /> Найден, нужно добавить(изменить) теги (67 шт.)<br />
             <font color="Black"> &hearts;</font> <input type="checkbox" id="notExist" name="notExist" value="yes" onclick="clickNotExist()" /> Не найден на местности. (6 шт.)<br />
-            <font color="Gray"> &hearts;</font> <input type="checkbox" id="toDelete" name="toDelete" value="yes" onclick="clickToDelete()" /> Нет у Белпочты, но есть на карте. (684 шт.)<span class="info-tooltip">
+            <font color="Gray"> &hearts;</font> <input type="checkbox" id="toDelete" name="toDelete" value="yes" onclick="clickToDelete()" /> Нет у Белпочты, но есть на карте. (683 шт.)<span class="info-tooltip">
                 <span class="info-icon">i</span>
                 <span class="tooltip-text">Ящики, которые ранее были найдены и привязаны с помощью ref:belpost</span>
             </span>
             <br />
             <font color="Green"> &hearts;</font> <input type="checkbox" id="found" name="found" checked=true onclick="clickFound()" /> Все в порядке (787 шт.)<br />
-            Всего точек 4112 шт.</p>
+            Всего точек 4111 шт.</p>
         </div>
         <div class="column" width=>
             <fieldset>
@@ -60893,22 +60893,6 @@ marker.bindPopup(`<b>Номер ящика 7-418</b><a href="?markerId=5904" tit
 <br /><table>
     <tr>
         <td><strong>Теги на карте:</strong><br/>amenity=post_box<br/>operator=Белпошта<br/>operator:be=Белпошта<br/>operator:en=Belposhta<br/>operator:ru=Белпочта<br/>operator:wikidata=Q2662336<br/>ref:belpost=5904<br/></td>
-        <td style="float:right"></td>
-    </tr>
-</table> `);
-var marker = L.marker([53.9499963,27.6765463],{icon:iconToDelete}).addTo(mymap);
-markersStorage.set(5905, marker);
-toDeleteMarkers.push(marker);
-marker.bindPopup(`<b>Номер ящика 7-419</b><a href="?markerId=5905" title="Ссылка">🔗</a><br /><b>остановка общественного транспорта &quot;Поликлиника № 28&quot;</b>
-<br />&#128065; <a target="_blank" href=https://www.openstreetmap.org/node/989435485>Карта</a> | &#9998; <a target="_blank" href=https://www.openstreetmap.org/edit?node=989435485#map=19/53.9499963/27.6765463>iD</a>
- | <a target="_blank" href=http://127.0.0.1:8111/load_and_zoom?left=27.6763463&top=53.9501963&right=27.6767463&bottom=53.9497963&select=node989435485&addtags=ref=7-419%7Cref:belpost=5905%7Coperator:wikidata=Q2662336%7Coperator=Белпошта%7Coperator:be=Белпошта%7Coperator:ru=Белпочта%7Coperator:en=Belposhta>JOSM</a>
- | <a target="_blank" href=https://www.mapillary.com/app/?lat=53.9499963&lng=27.6765463&z=18>Mapillary</a>
-  | <a target="_blank" href="https://pewu.github.io/osm-history/#/node/989435485">History</a>
- | <a target="_blank" href="history.html?#5905">Changes</a>
-<br />&#9993; <a target="_blank" href=https://belpost.by/Pochtovyyeyashchiki/5905><s>г. Минск, ул. Шафарнянская 2А</s></a>(ref:belpost=5905)
-<br /><table>
-    <tr>
-        <td><strong>Теги на карте:</strong><br/>amenity=post_box<br/>operator=Белпошта<br/>operator:be=Белпошта<br/>operator:en=Belposhta<br/>operator:ru=Белпочта<br/>operator:wikidata=Q2662336<br/>ref:belpost=5905<br/></td>
         <td style="float:right"></td>
     </tr>
 </table> `);
